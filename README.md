@@ -1,12 +1,15 @@
 # JEE Focus Widget
 
-Native Android home-screen widget. See project sources in `android-widget/`.
+A native Android home-screen widget with a dark, futuristic study-focus style.
 
 ## Features
-- IST clock and JEE countdown to 21 January 2027 (editable target)
-- Daily quote
-- Tap-to-cycle study focus: Physics, Chemistry, Maths
-- Dark futuristic theme
+- Live 24-hour IST clock (updates on the clock itself)
+- Countdown to 21 January 2027
+- Daily rotating motivational quote
+- Tap the study-goal line to cycle Physics, Chemistry, and Mathematics
+- Resizable medium-sized widget
 
 ## Build
-Open `android-widget/` with Android Studio (JDK 17, Android SDK 35), then Build > Build APK(s).
+Open this repository's root folder in Android Studio with JDK 17 and Android SDK 35, then build the app debug variant. The GitHub Actions workflow also builds and uploads a debug APK automatically on pushes to main.
+
+The target date is currently defined in app/src/main/java/com/example/jeefocuswidget/JeeWidgetProvider.kt.
